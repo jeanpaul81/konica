@@ -1,0 +1,7 @@
+{
+  "name": "Copy of Konica Minolta Inventory System",
+  "description": "Professional institutional application for the reception and inventory of Konica Minolta bizhub 651i equipment, featuring AI-powered OCR, QR scanning, and full audit traceability.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
